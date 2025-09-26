@@ -1,0 +1,10 @@
+{
+  "name": "bitcoin-puzzle-solver",
+  "version": "1.0.0",
+  "description": "Intelligent Bitcoin Puzzle Solver",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server .",
+    "dev": "npx live-server ."
+  }
+}
